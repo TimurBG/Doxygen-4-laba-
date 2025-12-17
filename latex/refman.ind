@@ -1,0 +1,56 @@
+\begin{theindex}
+
+  \item {cipher\_error}, \hyperpage{7}
+  \item {convert}
+    \subitem {modAlphaCipher}, \hyperpage{10}
+
+  \indexspace
+
+  \item {decrypt}
+    \subitem {modAlphaCipher}, \hyperpage{10}
+    \subitem {RouteCipher}, \hyperpage{15}
+
+  \indexspace
+
+  \item {encrypt}
+    \subitem {modAlphaCipher}, \hyperpage{11}
+    \subitem {RouteCipher}, \hyperpage{16}
+
+  \indexspace
+
+  \item {getValidCipherText}
+    \subitem {modAlphaCipher}, \hyperpage{12}
+    \subitem {RouteCipher}, \hyperpage{17}
+  \item {getValidKey}
+    \subitem {modAlphaCipher}, \hyperpage{12}
+    \subitem {RouteCipher}, \hyperpage{17}
+  \item {getValidOpenText}
+    \subitem {modAlphaCipher}, \hyperpage{13}
+    \subitem {RouteCipher}, \hyperpage{18}
+
+  \indexspace
+
+  \item {modAlphaCipher}, \hyperpage{8}
+    \subitem {convert}, \hyperpage{10}
+    \subitem {decrypt}, \hyperpage{10}
+    \subitem {encrypt}, \hyperpage{11}
+    \subitem {getValidCipherText}, \hyperpage{12}
+    \subitem {getValidKey}, \hyperpage{12}
+    \subitem {getValidOpenText}, \hyperpage{13}
+    \subitem {modAlphaCipher}, \hyperpage{9}
+  \item {modAlphaCipher.cpp}, \hyperpage{19}
+  \item {modAlphaCipher.h}, \hyperpage{20}
+
+  \indexspace
+
+  \item {RouteCipher}, \hyperpage{14}
+    \subitem {decrypt}, \hyperpage{15}
+    \subitem {encrypt}, \hyperpage{16}
+    \subitem {getValidCipherText}, \hyperpage{17}
+    \subitem {getValidKey}, \hyperpage{17}
+    \subitem {getValidOpenText}, \hyperpage{18}
+    \subitem {RouteCipher}, \hyperpage{14}
+  \item {RouteCipher.cpp}, \hyperpage{21}
+  \item {RouteCipher.h}, \hyperpage{22}
+
+\end{theindex}

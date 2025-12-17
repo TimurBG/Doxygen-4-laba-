@@ -1,0 +1,245 @@
+\hypertarget{classRouteCipher}{}\doxysection{Класс Route\+Cipher}
+\label{classRouteCipher}\index{RouteCipher@{RouteCipher}}
+
+
+Класс для шифрования методом табличной маршрутной перестановки  
+
+
+
+
+{\ttfamily \#include $<$Route\+Cipher.\+h$>$}
+
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classRouteCipher_a72db9f8e6ec440800a9eec4ed53fa5d5}\label{classRouteCipher_a72db9f8e6ec440800a9eec4ed53fa5d5}} 
+{\bfseries Route\+Cipher} ()=delete
+\begin{DoxyCompactList}\small\item\em Запрет конструктора без параметров \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classRouteCipher_a15b55fbb35c404d2046520bf350e2cbb}{Route\+Cipher}} (int k)
+\begin{DoxyCompactList}\small\item\em Конструктор с ключом \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classRouteCipher_af073f32ab62f30d17c744626de2145e8}{encrypt}} (const std\+::wstring \&open\+\_\+text)
+\begin{DoxyCompactList}\small\item\em Шифрование открытого текста \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classRouteCipher_a2cd9dc5fbbeb1a6c76d53f4551f47181}{decrypt}} (const std\+::wstring \&cipher\+\_\+text)
+\begin{DoxyCompactList}\small\item\em Дешифрование шифротекста \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classRouteCipher_a160a335c609c4e58cfccd64b2a636afe}{get\+Valid\+Key}} (const int k)
+\begin{DoxyCompactList}\small\item\em Валидация ключа \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classRouteCipher_a49b60ff42e6348f87435031635f2e788}{get\+Valid\+Open\+Text}} (const std\+::wstring \&s)
+\begin{DoxyCompactList}\small\item\em Валидация открытого текста \end{DoxyCompactList}\item 
+std\+::wstring \mbox{\hyperlink{classRouteCipher_a9e0228f738bca7cf69baac3b57109d0e}{get\+Valid\+Cipher\+Text}} (const std\+::wstring \&s)
+\begin{DoxyCompactList}\small\item\em Валидация шифротекста \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classRouteCipher_a3fe0c2772f59c90bf2e2f0246646926c}\label{classRouteCipher_a3fe0c2772f59c90bf2e2f0246646926c}} 
+int {\bfseries key}
+\begin{DoxyCompactList}\small\item\em Количество столбцов таблицы \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для шифрования методом табличной маршрутной перестановки 
+
+Маршрут записи\+: по горизонтали слева направо, сверху вниз. Маршрут считывания\+: сверху вниз, справа налево. 
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classRouteCipher_a15b55fbb35c404d2046520bf350e2cbb}\label{classRouteCipher_a15b55fbb35c404d2046520bf350e2cbb}} 
+\index{RouteCipher@{RouteCipher}!RouteCipher@{RouteCipher}}
+\index{RouteCipher@{RouteCipher}!RouteCipher@{RouteCipher}}
+\doxysubsubsection{\texorpdfstring{RouteCipher()}{RouteCipher()}}
+{\footnotesize\ttfamily Route\+Cipher\+::\+Route\+Cipher (\begin{DoxyParamCaption}\item[{int}]{k }\end{DoxyParamCaption})}
+
+
+
+Конструктор с ключом 
+
+Конструктор класса \mbox{\hyperlink{classRouteCipher}{Route\+Cipher}}.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em k} & Ключ шифрования (количество столбцов) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classcipher__error}{cipher\+\_\+error}}} & При невалидном ключе (\texorpdfstring{$<$}{<}=1)\\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Аргументы}
+{\em k} & Ключ шифрования (количество столбцов таблицы)\\
+\hline
+\end{DoxyParams}
+Инициализирует объект с указанным ключом 
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classcipher__error}{cipher\+\_\+error}}} & При невалидном ключе \\
+\hline
+\end{DoxyExceptions}
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classRouteCipher_a2cd9dc5fbbeb1a6c76d53f4551f47181}\label{classRouteCipher_a2cd9dc5fbbeb1a6c76d53f4551f47181}} 
+\index{RouteCipher@{RouteCipher}!decrypt@{decrypt}}
+\index{decrypt@{decrypt}!RouteCipher@{RouteCipher}}
+\doxysubsubsection{\texorpdfstring{decrypt()}{decrypt()}}
+{\footnotesize\ttfamily std\+::wstring Route\+Cipher\+::decrypt (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{cipher\+\_\+text }\end{DoxyParamCaption})}
+
+
+
+Дешифрование шифротекста 
+
+Дешифрование шифротекста методом маршрутной перестановки
+
+
+\begin{DoxyParams}{Аргументы}
+{\em cipher\+\_\+text} & Зашифрованный текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Расшифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classcipher__error}{cipher\+\_\+error}}} & При пустом шифротексте\\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Аргументы}
+{\em cipher\+\_\+text} & Зашифрованный текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Расшифрованная строка
+\end{DoxyReturn}
+Алгоритм дешифрования\+:
+\begin{DoxyEnumerate}
+\item Шифротекст записывается в таблицу сверху вниз, справа налево
+\item Открытый текст считывается по горизонтали слева направо, сверху вниз
+\item Удаляются лишние пробелы в конце строки 
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classcipher__error}{cipher\+\_\+error}}} & При пустом или невалидном шифротексте \\
+\hline
+\end{DoxyExceptions}
+
+\end{DoxyEnumerate}\mbox{\Hypertarget{classRouteCipher_af073f32ab62f30d17c744626de2145e8}\label{classRouteCipher_af073f32ab62f30d17c744626de2145e8}} 
+\index{RouteCipher@{RouteCipher}!encrypt@{encrypt}}
+\index{encrypt@{encrypt}!RouteCipher@{RouteCipher}}
+\doxysubsubsection{\texorpdfstring{encrypt()}{encrypt()}}
+{\footnotesize\ttfamily std\+::wstring Route\+Cipher\+::encrypt (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{open\+\_\+text }\end{DoxyParamCaption})}
+
+
+
+Шифрование открытого текста 
+
+Шифрование открытого текста методом маршрутной перестановки
+
+
+\begin{DoxyParams}{Аргументы}
+{\em open\+\_\+text} & Открытый текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Зашифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classcipher__error}{cipher\+\_\+error}}} & При пустом тексте\\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Аргументы}
+{\em open\+\_\+text} & Открытый текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Зашифрованная строка
+\end{DoxyReturn}
+Алгоритм шифрования\+:
+\begin{DoxyEnumerate}
+\item Текст записывается в таблицу по горизонтали слева направо, сверху вниз
+\item Шифротекст считывается сверху вниз, справа налево 
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classcipher__error}{cipher\+\_\+error}}} & При пустом или невалидном открытом тексте \\
+\hline
+\end{DoxyExceptions}
+
+\end{DoxyEnumerate}\mbox{\Hypertarget{classRouteCipher_a9e0228f738bca7cf69baac3b57109d0e}\label{classRouteCipher_a9e0228f738bca7cf69baac3b57109d0e}} 
+\index{RouteCipher@{RouteCipher}!getValidCipherText@{getValidCipherText}}
+\index{getValidCipherText@{getValidCipherText}!RouteCipher@{RouteCipher}}
+\doxysubsubsection{\texorpdfstring{getValidCipherText()}{getValidCipherText()}}
+{\footnotesize\ttfamily std\+::wstring Route\+Cipher\+::get\+Valid\+Cipher\+Text (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Валидация шифротекста 
+
+Валидация зашифрованного текста
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Зашифрованный текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Валидированный шифротекст
+\end{DoxyReturn}
+Проверяет, что текст не пустой 
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classcipher__error}{cipher\+\_\+error}}} & При пустом тексте \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classRouteCipher_a160a335c609c4e58cfccd64b2a636afe}\label{classRouteCipher_a160a335c609c4e58cfccd64b2a636afe}} 
+\index{RouteCipher@{RouteCipher}!getValidKey@{getValidKey}}
+\index{getValidKey@{getValidKey}!RouteCipher@{RouteCipher}}
+\doxysubsubsection{\texorpdfstring{getValidKey()}{getValidKey()}}
+{\footnotesize\ttfamily int Route\+Cipher\+::get\+Valid\+Key (\begin{DoxyParamCaption}\item[{const int}]{k }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Валидация ключа 
+
+Валидация ключа шифрования
+
+
+\begin{DoxyParams}{Аргументы}
+{\em k} & Ключ (количество столбцов) \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Валидированный ключ
+\end{DoxyReturn}
+Проверяет, что ключ является положительным числом больше 1 
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classcipher__error}{cipher\+\_\+error}}} & При невалидном ключе \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classRouteCipher_a49b60ff42e6348f87435031635f2e788}\label{classRouteCipher_a49b60ff42e6348f87435031635f2e788}} 
+\index{RouteCipher@{RouteCipher}!getValidOpenText@{getValidOpenText}}
+\index{getValidOpenText@{getValidOpenText}!RouteCipher@{RouteCipher}}
+\doxysubsubsection{\texorpdfstring{getValidOpenText()}{getValidOpenText()}}
+{\footnotesize\ttfamily std\+::wstring Route\+Cipher\+::get\+Valid\+Open\+Text (\begin{DoxyParamCaption}\item[{const std\+::wstring \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Валидация открытого текста 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Открытый текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Валидированный текст
+\end{DoxyReturn}
+Проверяет, что текст не пустой 
+\begin{DoxyExceptions}{Исключения}
+{\em \mbox{\hyperlink{classcipher__error}{cipher\+\_\+error}}} & При пустом тексте \\
+\hline
+\end{DoxyExceptions}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{RouteCipher_8h}{Route\+Cipher.\+h}}\item 
+\mbox{\hyperlink{RouteCipher_8cpp}{Route\+Cipher.\+cpp}}\end{DoxyCompactItemize}
